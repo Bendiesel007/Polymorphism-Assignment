@@ -22,6 +22,10 @@ namespace PolymorphismAssignment
         {
             Console.WriteLine($"{Name} has decided to quit the job. Goodbye!");
         }
+        public override void SayName()
+        {
+            throw new NotImplementedException();
+        }
     }
 }
 
