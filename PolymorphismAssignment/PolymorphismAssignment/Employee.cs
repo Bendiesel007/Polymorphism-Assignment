@@ -5,7 +5,7 @@ using System.Text;
 namespace PolymorphismAssignment
 {
     // Define the Employee class that implements the IQuittable interface
-    public class Employee : IQuittable
+    public class Employee : Person, IQuittable
     {
         // Property to store the employee's name
         public string Name { get; set; }
